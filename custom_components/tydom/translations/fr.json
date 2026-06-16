@@ -1,0 +1,57 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Delta Dore Tydom",
+        "description": "Choisissez comment fournir le mot de passe de la passerelle.",
+        "menu_options": {
+          "cloud": "Utiliser mon compte Delta Dore (récupération automatique du mot de passe)",
+          "local": "Saisir directement le mot de passe local de la passerelle"
+        }
+      },
+      "cloud": {
+        "title": "Compte Delta Dore",
+        "description": "Home Assistant va récupérer le mot de passe local de votre passerelle depuis le cloud Delta Dore, puis se connecter en local.",
+        "data": {
+          "host": "Adresse IP de la passerelle",
+          "mac": "Adresse MAC de la passerelle",
+          "email": "E-mail du compte Delta Dore",
+          "password": "Mot de passe du compte Delta Dore"
+        },
+        "data_description": {
+          "host": "IP locale du boîtier Tydom/Tywell, ex. 192.168.1.50",
+          "mac": "Visible dans l'app Tydom ou sur l'étiquette du boîtier, ex. 001A25XXXXXX"
+        }
+      },
+      "local": {
+        "title": "Mot de passe local",
+        "description": "À utiliser si vous avez déjà extrait le mot de passe local de la passerelle.",
+        "data": {
+          "host": "Adresse IP de la passerelle",
+          "mac": "Adresse MAC de la passerelle",
+          "password": "Mot de passe local de la passerelle"
+        },
+        "data_description": {
+          "host": "IP locale du boîtier Tydom/Tywell, ex. 192.168.1.50",
+          "mac": "Visible dans l'app Tydom ou sur l'étiquette du boîtier, ex. 001A25XXXXXX"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Ré-authentification Tydom",
+        "description": "La passerelle a refusé le mot de passe enregistré. Saisissez-le à nouveau (méthode {method}).",
+        "data": {
+          "password": "Mot de passe"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de joindre la passerelle. Vérifiez l'adresse IP et que Home Assistant est sur le même réseau.",
+      "invalid_auth": "Échec de l'authentification. Vérifiez les identifiants.",
+      "unknown": "Erreur inattendue."
+    },
+    "abort": {
+      "already_configured": "Cette passerelle est déjà configurée.",
+      "reauth_successful": "Ré-authentification réussie."
+    }
+  }
+}

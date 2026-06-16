@@ -1,0 +1,57 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Delta Dore Tydom",
+        "description": "Choose how to provide the gateway password.",
+        "menu_options": {
+          "cloud": "Use my Delta Dore account (fetch password automatically)",
+          "local": "Enter the gateway's local password directly"
+        }
+      },
+      "cloud": {
+        "title": "Delta Dore account",
+        "description": "Home Assistant will retrieve the local password of your gateway from the Delta Dore cloud, then connect locally.",
+        "data": {
+          "host": "Gateway IP address",
+          "mac": "Gateway MAC address",
+          "email": "Delta Dore account e-mail",
+          "password": "Delta Dore account password"
+        },
+        "data_description": {
+          "host": "Local IP of the Tydom/Tywell box, e.g. 192.168.1.50",
+          "mac": "Found in the Tydom app or on the device label, e.g. 001A25XXXXXX"
+        }
+      },
+      "local": {
+        "title": "Local password",
+        "description": "Use this if you already extracted the gateway's local password.",
+        "data": {
+          "host": "Gateway IP address",
+          "mac": "Gateway MAC address",
+          "password": "Gateway local password"
+        },
+        "data_description": {
+          "host": "Local IP of the Tydom/Tywell box, e.g. 192.168.1.50",
+          "mac": "Found in the Tydom app or on the device label, e.g. 001A25XXXXXX"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate Tydom",
+        "description": "The gateway rejected the stored password. Enter it again ({method} method).",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot reach the gateway. Check the IP address and that Home Assistant is on the same network.",
+      "invalid_auth": "Authentication failed. Check the credentials.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This gateway is already configured.",
+      "reauth_successful": "Re-authentication was successful."
+    }
+  }
+}

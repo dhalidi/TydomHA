@@ -1,0 +1,16 @@
+{
+  "domain": "tydom",
+  "name": "Delta Dore Tydom",
+  "codeowners": ["@dhalidi"],
+  "config_flow": true,
+  "dependencies": [],
+  "dhcp": [
+    { "macaddress": "001A25*" }
+  ],
+  "documentation": "https://github.com/dhalidi/TydomHA",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/dhalidi/TydomHA/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
