@@ -121,6 +121,17 @@ Le protocole est du HTTP encapsulé dans un WebSocket TLS :
   `[{"name":"positionCmd","value":"UP|DOWN|STOP"}]` ou
   `[{"name":"position","value":<0-100>}]`.
 
+## Développement
+
+```bash
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements_test.txt
+pytest
+```
+
+Les tests couvrent le protocole (trames, digest), l'assistant de configuration
+et les volets, sans box ni réseau. Ils tournent aussi sur GitHub à chaque push.
+
 ## Avertissement
 
 Projet communautaire non affilié à Delta Dore. Pensez à mettre à jour les URLs
